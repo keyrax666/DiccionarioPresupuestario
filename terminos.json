@@ -3977,23 +3977,57 @@
     "id": "pendiente-corte-presupuestario",
     "termino": "Corte presupuestario",
     "categoria": "Gestión presupuestaria",
-    "definicion": "Concepto relacionado con gestión presupuestaria. Ficha en preparación editorial: su definición técnica y aplicación deben verificarse en fuentes oficiales antes de utilizarse como referencia.",
-    "ejemplo": "Pendiente de incorporar un caso práctico validado para unidades ejecutoras del sector salud.",
-    "fuente": "Pendiente de validación documental",
-    "url": "https://www.minfin.gob.gt/legislacion-y-normas/manuales",
-    "revision": "Entrada de índice en desarrollo; no constituye una definición normativa validada.",
-    "estado": "en_preparacion"
+    "definicion": "Fecha o período de referencia al que corresponden los datos de un reporte presupuestario.",
+    "ejemplo": "Ejemplo ficticio: al 31 de octubre se registran Q80,000 devengados; al 30 de noviembre Q95,000. La diferencia de Q15,000 requiere revisar movimientos y ajustes del período.",
+    "fuente": "SVET, reporte institucional SICOIN de ejecución de gastos, enero a octubre 2026.",
+    "url": "https://svet.gob.gt/tu-gobierno-en-numeros/",
+    "revision": "2026-11-30 · Revisión editorial con reporte oficial; no constituye instrucción normativa.",
+    "estado": "desarrollada",
+    "explicacion": "Distingue el período de operaciones incluido de la fecha de generación del informe. Un reporte acumulado hasta octubre no representa necesariamente la situación de noviembre.",
+    "finalidad": "En una unidad ejecutora hospitalaria sirve para conciliar informes de compras y presupuesto con un mismo horizonte temporal.",
+    "cuando": "Durante el seguimiento financiero y la preparación de informes de la unidad ejecutora.",
+    "procedimiento": "Seleccionar ejercicio, unidad, período y estructura; conservar el reporte original; comparar únicamente cifras con filtros equivalentes y documentar ajustes posteriores.",
+    "caso": "Ejemplo ficticio: al 31 de octubre se registran Q80,000 devengados; al 30 de noviembre Q95,000. La diferencia de Q15,000 requiere revisar movimientos y ajustes del período.",
+    "advertencia": "No comparar un reporte acumulado con uno mensual ni confundir fecha de descarga con fecha de corte.",
+    "diferencias": "No comparar un reporte acumulado con uno mensual ni confundir fecha de descarga con fecha de corte.",
+    "documentos": "Reporte SICOIN de ejecución, filtros y fecha de corte, documentos institucionales de respaldo.",
+    "nivel": "tecnica",
+    "fuentes_detalladas": [
+      {
+        "titulo": "SVET — Tu gobierno en números, reporte SICOIN",
+        "url": "https://svet.gob.gt/tu-gobierno-en-numeros/",
+        "detalle": "Reporte institucional con período, asignado, vigente, etapas y saldos; los procedimientos y ejemplos son didácticos."
+      }
+    ],
+    "confianza": "Media: respaldo empírico institucional; no se afirma un procedimiento normativo universal."
   },
   {
     "id": "pendiente-cierre-mensual",
     "termino": "Cierre mensual",
     "categoria": "Gestión presupuestaria",
-    "definicion": "Concepto relacionado con gestión presupuestaria. Ficha en preparación editorial: su definición técnica y aplicación deben verificarse en fuentes oficiales antes de utilizarse como referencia.",
-    "ejemplo": "Pendiente de incorporar un caso práctico validado para unidades ejecutoras del sector salud.",
-    "fuente": "Pendiente de validación documental",
-    "url": "https://www.minfin.gob.gt/legislacion-y-normas/manuales",
-    "revision": "Entrada de índice en desarrollo; no constituye una definición normativa validada.",
-    "estado": "en_preparacion"
+    "definicion": "Revisión y consolidación de información presupuestaria correspondiente a un mes para seguimiento institucional.",
+    "ejemplo": "Ejemplo ficticio: devengado acumulado de septiembre Q120,000 y de octubre Q145,000. La variación Q25,000 se contrasta con registros del mes y ajustes antes de informar.",
+    "fuente": "SVET, reporte institucional SICOIN de ejecución de gastos, enero a octubre 2026.",
+    "url": "https://svet.gob.gt/tu-gobierno-en-numeros/",
+    "revision": "2026-11-30 · Revisión editorial con reporte oficial; no constituye instrucción normativa.",
+    "estado": "desarrollada",
+    "explicacion": "En sentido didáctico se refiere al control de cifras del período; no implica por sí mismo bloqueo del sistema ni cierre contable formal.",
+    "finalidad": "Permite a una unidad ejecutora preparar informes mensuales y detectar operaciones pendientes de conciliación.",
+    "cuando": "Durante el seguimiento financiero y la preparación de informes de la unidad ejecutora.",
+    "procedimiento": "Obtener reportes al fin del mes; cotejar registros y respaldos; identificar diferencias y pendientes; documentar ajustes y remitir el informe según instrucciones institucionales.",
+    "caso": "Ejemplo ficticio: devengado acumulado de septiembre Q120,000 y de octubre Q145,000. La variación Q25,000 se contrasta con registros del mes y ajustes antes de informar.",
+    "advertencia": "No afirmar que existe una fecha universal de bloqueo ni corregir registros sin autorización.",
+    "diferencias": "No afirmar que existe una fecha universal de bloqueo ni corregir registros sin autorización.",
+    "documentos": "Reporte SICOIN de ejecución, filtros y fecha de corte, documentos institucionales de respaldo.",
+    "nivel": "tecnica",
+    "fuentes_detalladas": [
+      {
+        "titulo": "SVET — Tu gobierno en números, reporte SICOIN",
+        "url": "https://svet.gob.gt/tu-gobierno-en-numeros/",
+        "detalle": "Reporte institucional con período, asignado, vigente, etapas y saldos; los procedimientos y ejemplos son didácticos."
+      }
+    ],
+    "confianza": "Media: respaldo empírico institucional; no se afirma un procedimiento normativo universal."
   },
   {
     "id": "pendiente-cierre-cuatrimestral",
@@ -4010,23 +4044,57 @@
     "id": "pendiente-revision-de-saldos",
     "termino": "Revisión de saldos",
     "categoria": "Gestión presupuestaria",
-    "definicion": "Concepto relacionado con gestión presupuestaria. Ficha en preparación editorial: su definición técnica y aplicación deben verificarse en fuentes oficiales antes de utilizarse como referencia.",
-    "ejemplo": "Pendiente de incorporar un caso práctico validado para unidades ejecutoras del sector salud.",
-    "fuente": "Pendiente de validación documental",
-    "url": "https://www.minfin.gob.gt/legislacion-y-normas/manuales",
-    "revision": "Entrada de índice en desarrollo; no constituye una definición normativa validada.",
-    "estado": "en_preparacion"
+    "definicion": "Análisis de los importes pendientes o disponibles que presenta un reporte presupuestario.",
+    "ejemplo": "Ejemplo ficticio sin precompromisos: vigente Q100,000, comprometido Q70,000, devengado Q50,000 y pagado Q40,000. Saldo por comprometer Q30,000; vigente menos devengado Q50,000; pendiente de pago Q10,000.",
+    "fuente": "SVET, reporte institucional SICOIN de ejecución de gastos, enero a octubre 2026.",
+    "url": "https://svet.gob.gt/tu-gobierno-en-numeros/",
+    "revision": "2026-11-30 · Revisión editorial con reporte oficial; no constituye instrucción normativa.",
+    "estado": "desarrollada",
+    "explicacion": "El reporte SICOIN consultado distingue saldo por comprometer, por devengar y por pagar; cada columna responde a una pregunta diferente.",
+    "finalidad": "Presupuesto puede contrastar los saldos de una estructura con solicitudes de compra y obligaciones pendientes, sin sustituir las autorizaciones correspondientes.",
+    "cuando": "Durante el seguimiento financiero y la preparación de informes de la unidad ejecutora.",
+    "procedimiento": "Consultar el vigente y las etapas del gasto con iguales filtros; verificar precompromisos y restricciones; conciliar diferencias con documentos de respaldo y comunicar inconsistencias.",
+    "caso": "Ejemplo ficticio sin precompromisos: vigente Q100,000, comprometido Q70,000, devengado Q50,000 y pagado Q40,000. Saldo por comprometer Q30,000; vigente menos devengado Q50,000; pendiente de pago Q10,000.",
+    "advertencia": "No tratar el saldo por devengar como crédito libre ni el saldo por pagar como disponibilidad bancaria.",
+    "diferencias": "No tratar el saldo por devengar como crédito libre ni el saldo por pagar como disponibilidad bancaria.",
+    "documentos": "Reporte SICOIN de ejecución, filtros y fecha de corte, documentos institucionales de respaldo.",
+    "nivel": "tecnica",
+    "fuentes_detalladas": [
+      {
+        "titulo": "SVET — Tu gobierno en números, reporte SICOIN",
+        "url": "https://svet.gob.gt/tu-gobierno-en-numeros/",
+        "detalle": "Reporte institucional con período, asignado, vigente, etapas y saldos; los procedimientos y ejemplos son didácticos."
+      }
+    ],
+    "confianza": "Media: respaldo empírico institucional; no se afirma un procedimiento normativo universal."
   },
   {
     "id": "pendiente-reporte-comparativo",
     "termino": "Reporte comparativo",
     "categoria": "Gestión presupuestaria",
-    "definicion": "Concepto relacionado con gestión presupuestaria. Ficha en preparación editorial: su definición técnica y aplicación deben verificarse en fuentes oficiales antes de utilizarse como referencia.",
-    "ejemplo": "Pendiente de incorporar un caso práctico validado para unidades ejecutoras del sector salud.",
-    "fuente": "Pendiente de validación documental",
-    "url": "https://www.minfin.gob.gt/legislacion-y-normas/manuales",
-    "revision": "Entrada de índice en desarrollo; no constituye una definición normativa validada.",
-    "estado": "en_preparacion"
+    "definicion": "Presentación de cifras presupuestarias de dos o más referencias para identificar diferencias.",
+    "ejemplo": "Ejemplo ficticio: asignado Q200,000 y vigente Q230,000; diferencia Q30,000, equivalente al 15% del asignado. No implica que ese aumento esté íntegramente disponible.",
+    "fuente": "SVET, reporte institucional SICOIN de ejecución de gastos, enero a octubre 2026.",
+    "url": "https://svet.gob.gt/tu-gobierno-en-numeros/",
+    "revision": "2026-11-30 · Revisión editorial con reporte oficial; no constituye instrucción normativa.",
+    "estado": "desarrollada",
+    "explicacion": "Puede comparar asignado y vigente, o ejecución de distintos períodos. La comparación debe conservar unidad monetaria, alcance institucional y etapa del gasto.",
+    "finalidad": "En un hospital ayuda a explicar cambios de asignación y avance financiero a gerencia.",
+    "cuando": "Durante el seguimiento financiero y la preparación de informes de la unidad ejecutora.",
+    "procedimiento": "Definir la pregunta; obtener reportes con filtros equivalentes; calcular diferencia absoluta y, si la base es distinta de cero, relativa; explicar modificaciones y conservar respaldos.",
+    "caso": "Ejemplo ficticio: asignado Q200,000 y vigente Q230,000; diferencia Q30,000, equivalente al 15% del asignado. No implica que ese aumento esté íntegramente disponible.",
+    "advertencia": "No dividir entre cero, mezclar etapas ni atribuir toda diferencia a nuevas compras sin examinar modificaciones.",
+    "diferencias": "No dividir entre cero, mezclar etapas ni atribuir toda diferencia a nuevas compras sin examinar modificaciones.",
+    "documentos": "Reporte SICOIN de ejecución, filtros y fecha de corte, documentos institucionales de respaldo.",
+    "nivel": "tecnica",
+    "fuentes_detalladas": [
+      {
+        "titulo": "SVET — Tu gobierno en números, reporte SICOIN",
+        "url": "https://svet.gob.gt/tu-gobierno-en-numeros/",
+        "detalle": "Reporte institucional con período, asignado, vigente, etapas y saldos; los procedimientos y ejemplos son didácticos."
+      }
+    ],
+    "confianza": "Media: respaldo empírico institucional; no se afirma un procedimiento normativo universal."
   },
   {
     "id": "pendiente-catalogo-de-cuentas",
