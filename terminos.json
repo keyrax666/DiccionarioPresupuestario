@@ -95,11 +95,29 @@
     "id": "credito-presupuestario",
     "termino": "Crédito presupuestario",
     "categoria": "Conceptos presupuestarios",
-    "definicion": "Autorización de gasto asignada a una estructura determinada.",
-    "ejemplo": "En un hospital público: consultar o documentar «crédito presupuestario» durante la gestión de recursos, de acuerdo con los procedimientos aplicables.",
-    "fuente": "Ejecución",
-    "url": "https://www.minfin.gob.gt/wp-content/uploads/archivos/manuales/aspectos_basicos_del_presupuesto.pdf",
-    "revision": "Síntesis didáctica; verificar aplicación específica en normativa vigente."
+    "definicion": "Autorización presupuestaria para realizar gastos dentro de un monto y finalidad determinados.",
+    "ejemplo": "Caso ficticio: una asignación vigente de Q100,000 para insumos tiene Q70,000 comprometidos. Sin otras afectaciones, quedan Q30,000 por comprometer; una solicitud de Q40,000 requiere resolver la insuficiencia antes de comprometer.",
+    "fuente": "CNA, Decreto 101-97, artículo 26, límite de egresos y destino",
+    "url": "https://www.cna.gob.gt/Documentos/LeyOrganicaPresupuesto.pdf#page=12",
+    "revision": "2026-12-08 · Revisión editorial de fuentes oficiales; verificar reformas y reglas específicas antes de aplicar.",
+    "explicacion": "El crédito delimita la capacidad de gasto autorizada; las modificaciones aprobadas alteran el presupuesto vigente. La existencia de crédito no equivale a disponibilidad de efectivo ni sustituye los demás requisitos de contratación.",
+    "finalidad": "Presupuesto hospitalario verifica la estructura y el saldo antes de tramitar una necesidad de bienes o servicios.",
+    "procedimiento": "Identificar ejercicio, unidad, programa, renglón y fuente; revisar asignación vigente y afectaciones; contrastar monto solicitado con saldo utilizable; documentar insuficiencias y tramitar ajustes por la vía competente si corresponde.",
+    "caso": "Caso ficticio: una asignación vigente de Q100,000 para insumos tiene Q70,000 comprometidos. Sin otras afectaciones, quedan Q30,000 por comprometer; una solicitud de Q40,000 requiere resolver la insuficiencia antes de comprometer.",
+    "advertencia": "No confundir crédito con préstamo, caja o cuota financiera; no usar una asignación para otra finalidad sin modificación autorizada.",
+    "documentos": "Reporte de ejecución, modificaciones aprobadas y expediente de solicitud.",
+    "cuando": "Durante la revisión y seguimiento de la ejecución presupuestaria, según las responsabilidades institucionales.",
+    "diferencias": "No confundir crédito con préstamo, caja o cuota financiera; no usar una asignación para otra finalidad sin modificación autorizada.",
+    "estado": "desarrollada",
+    "nivel": "tecnica",
+    "confianza": "Media: fundamento documental oficial comprobado; procedimiento y ejemplo didácticos, sin certificación integral de vigencia.",
+    "fuentes_detalladas": [
+      {
+        "titulo": "CNA, Decreto 101-97, artículo 26, límite de egresos y destino",
+        "url": "https://www.cna.gob.gt/Documentos/LeyOrganicaPresupuesto.pdf#page=12",
+        "detalle": "Fundamento conceptual; no acredita un flujo informático obligatorio."
+      }
+    ]
   },
   {
     "id": "asignacion-presupuestaria",
@@ -3835,12 +3853,34 @@
     "id": "pendiente-consolidacion-presupuestaria",
     "termino": "Consolidación presupuestaria",
     "categoria": "Gestión presupuestaria",
-    "definicion": "Concepto relacionado con gestión presupuestaria. Ficha en preparación editorial: su definición técnica y aplicación deben verificarse en fuentes oficiales antes de utilizarse como referencia.",
-    "ejemplo": "Pendiente de incorporar un caso práctico validado para unidades ejecutoras del sector salud.",
-    "fuente": "Pendiente de validación documental",
-    "url": "https://www.minfin.gob.gt/legislacion-y-normas/manuales",
-    "revision": "Entrada de índice en desarrollo; no constituye una definición normativa validada.",
-    "estado": "en_preparacion"
+    "definicion": "Integración ordenada de información presupuestaria de varias unidades o entidades para obtener una visión conjunta.",
+    "ejemplo": "Caso ficticio: dos hospitales con devengados de Q120,000 y Q80,000 reportan Q200,000 conjuntamente si no existen duplicidades ni ajustes de consolidación.",
+    "fuente": "MINFIN, Decreto 101-97, artículo 17 Bis; MINTRAB, publicación institucional de ejecución",
+    "url": "https://www.minfin.gob.gt/images/downloads/leyes_ongs/textos_legales/2_1decreto101_97.pdf#page=9",
+    "revision": "2026-12-08 · Revisión editorial de fuentes oficiales; verificar reformas y reglas específicas antes de aplicar.",
+    "estado": "desarrollada",
+    "explicacion": "La agregación exige homologar período, clasificación y etapa del gasto. Cuando se consolidan cuentas de entidades distintas, las operaciones internas requieren tratamiento conforme a la metodología aplicable para evitar duplicidades.",
+    "finalidad": "Una dirección financiera puede integrar información de hospitales para analizar el desempeño de una red; esto no transfiere automáticamente créditos entre unidades.",
+    "procedimiento": "Definir universo y corte; obtener reportes por unidad; comprobar identificadores y filtros; sumar magnitudes comparables; identificar operaciones internas y documentar ajustes autorizados; conciliar con los totales de origen.",
+    "caso": "Caso ficticio: dos hospitales con devengados de Q120,000 y Q80,000 reportan Q200,000 conjuntamente si no existen duplicidades ni ajustes de consolidación.",
+    "advertencia": "No sumar vigente con devengado, ni incluir dos veces una unidad o una transferencia interna. No eliminar operaciones sin metodología documentada.",
+    "documentos": "Reportes SICOIN por unidad, matriz de consolidación, conciliaciones y notas metodológicas.",
+    "cuando": "Durante la revisión y seguimiento de la ejecución presupuestaria, según las responsabilidades institucionales.",
+    "diferencias": "No sumar vigente con devengado, ni incluir dos veces una unidad o una transferencia interna. No eliminar operaciones sin metodología documentada.",
+    "nivel": "tecnica",
+    "confianza": "Media: fundamento documental oficial comprobado; procedimiento y ejemplo didácticos, sin certificación integral de vigencia.",
+    "fuentes_detalladas": [
+      {
+        "titulo": "MINFIN, Decreto 101-97, artículo 17 Bis; MINTRAB, publicación institucional de ejecución",
+        "url": "https://www.minfin.gob.gt/images/downloads/leyes_ongs/textos_legales/2_1decreto101_97.pdf#page=9",
+        "detalle": "Fundamento conceptual; no acredita un flujo informático obligatorio."
+      },
+      {
+        "titulo": "Publicación institucional de informes",
+        "url": "https://uip.mintrabajo.gob.gt/ley-organica-del-presupuesto-articulo-17-bis/",
+        "detalle": "Referencia práctica de seguimiento."
+      }
+    ]
   },
   {
     "id": "pendiente-descentralizacion-presupuestaria",
@@ -4033,12 +4073,34 @@
     "id": "pendiente-cierre-cuatrimestral",
     "termino": "Cierre cuatrimestral",
     "categoria": "Gestión presupuestaria",
-    "definicion": "Concepto relacionado con gestión presupuestaria. Ficha en preparación editorial: su definición técnica y aplicación deben verificarse en fuentes oficiales antes de utilizarse como referencia.",
-    "ejemplo": "Pendiente de incorporar un caso práctico validado para unidades ejecutoras del sector salud.",
-    "fuente": "Pendiente de validación documental",
-    "url": "https://www.minfin.gob.gt/legislacion-y-normas/manuales",
-    "revision": "Entrada de índice en desarrollo; no constituye una definición normativa validada.",
-    "estado": "en_preparacion"
+    "definicion": "Revisión de la ejecución física y financiera al concluir un período de cuatro meses del ejercicio fiscal.",
+    "ejemplo": "Caso ficticio: al finalizar agosto se han devengado Q600,000 de Q900,000 vigentes (66.7%) y realizado 7,000 de 12,000 consultas previstas (58.3%). Analizar ambos avances sin presumir que deben coincidir.",
+    "fuente": "MINFIN, Decreto 101-97, artículo 17 Bis; CNA, informes de gestión 2026",
+    "url": "https://www.minfin.gob.gt/images/downloads/leyes_ongs/textos_legales/2_1decreto101_97.pdf#page=9",
+    "revision": "2026-12-08 · Revisión editorial de fuentes oficiales; verificar reformas y reglas específicas antes de aplicar.",
+    "estado": "desarrollada",
+    "explicacion": "Los períodos son enero-abril, mayo-agosto y septiembre-diciembre. El seguimiento periódico permite contrastar metas y gasto; no equivale a liquidar el ejercicio ni a bloquear registros.",
+    "finalidad": "En un hospital, presupuesto y planificación coordinan cifras financieras y producción de servicios para explicar desviaciones.",
+    "procedimiento": "Fijar fecha de corte; obtener reportes acumulados y del período; conciliar estructuras y metas; explicar variaciones; remitir el informe según instrucciones institucionales.",
+    "caso": "Caso ficticio: al finalizar agosto se han devengado Q600,000 de Q900,000 vigentes (66.7%) y realizado 7,000 de 12,000 consultas previstas (58.3%). Analizar ambos avances sin presumir que deben coincidir.",
+    "advertencia": "No sumar dos reportes acumulados; verificar fechas, denominadores y metas reprogramadas. El cierre operativo interno no es una obligación uniforme de bloqueo del sistema.",
+    "documentos": "Reportes SICOIN, POA, registros de producción e informe de gestión.",
+    "cuando": "Durante la revisión y seguimiento de la ejecución presupuestaria, según las responsabilidades institucionales.",
+    "diferencias": "No sumar dos reportes acumulados; verificar fechas, denominadores y metas reprogramadas. El cierre operativo interno no es una obligación uniforme de bloqueo del sistema.",
+    "nivel": "tecnica",
+    "confianza": "Media: fundamento documental oficial comprobado; procedimiento y ejemplo didácticos, sin certificación integral de vigencia.",
+    "fuentes_detalladas": [
+      {
+        "titulo": "MINFIN, Decreto 101-97, artículo 17 Bis; CNA, informes de gestión 2026",
+        "url": "https://www.minfin.gob.gt/images/downloads/leyes_ongs/textos_legales/2_1decreto101_97.pdf#page=9",
+        "detalle": "Fundamento conceptual; no acredita un flujo informático obligatorio."
+      },
+      {
+        "titulo": "Publicación institucional de informes",
+        "url": "https://cna.gob.gt/LP.php",
+        "detalle": "Referencia práctica de seguimiento."
+      }
+    ]
   },
   {
     "id": "pendiente-revision-de-saldos",
