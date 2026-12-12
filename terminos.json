@@ -85,11 +85,29 @@
     "id": "presupuesto-ejecutado",
     "termino": "Presupuesto ejecutado",
     "categoria": "Conceptos presupuestarios",
-    "definicion": "Monto registrado en una etapa específica del gasto, que debe identificarse.",
-    "ejemplo": "En un hospital público: consultar o documentar «presupuesto ejecutado» durante la gestión de recursos, de acuerdo con los procedimientos aplicables.",
-    "fuente": "Ejecución",
-    "url": "https://www.minfin.gob.gt/wp-content/uploads/archivos/manuales/aspectos_basicos_del_presupuesto.pdf",
-    "revision": "Síntesis didáctica; verificar aplicación específica en normativa vigente."
+    "definicion": "Monto del presupuesto registrado en una etapa de ejecución identificada, usualmente devengado para el indicador financiero.",
+    "ejemplo": "Caso ficticio: vigente Q500,000, comprometido Q400,000, devengado Q300,000 y pagado Q250,000; ejecución devengada 60%, pagada 50%.",
+    "fuente": "SVET, reporte SICOIN enero a noviembre de 2026",
+    "url": "https://svet.gob.gt/tu-gobierno-en-numeros/",
+    "revision": "2026-12-12 · Revisión documental oficial; verificar reglas específicas y reformas aplicables.",
+    "explicacion": "Comprometido, devengado y pagado son etapas distintas; el porcentaje debe indicar numerador, denominador, período y alcance.",
+    "finalidad": "Comparar avance financiero de servicios hospitalarios y detectar diferencias entre etapas.",
+    "procedimiento": "Obtener reporte del mismo ejercicio y corte; identificar vigente y etapa; calcular devengado dividido por vigente cuando ese sea el indicador; contrastar con metas físicas y explicar diferencias.",
+    "caso": "Caso ficticio: vigente Q500,000, comprometido Q400,000, devengado Q300,000 y pagado Q250,000; ejecución devengada 60%, pagada 50%.",
+    "advertencia": "No sumar etapas acumuladas ni interpretar un porcentaje alto como prueba de cumplimiento físico; si vigente es cero, no calcular porcentaje.",
+    "diferencias": "No sumar etapas acumuladas ni interpretar un porcentaje alto como prueba de cumplimiento físico; si vigente es cero, no calcular porcentaje.",
+    "documentos": "Reporte SICOIN de ejecución y reporte de metas.",
+    "cuando": "En la fase de gestión indicada en el procedimiento, conforme a las responsabilidades institucionales.",
+    "estado": "desarrollada",
+    "nivel": "tecnica",
+    "confianza": "Media: fuente oficial contrastada; ejemplo y procedimiento didácticos, sin certificación integral de vigencia.",
+    "fuentes_detalladas": [
+      {
+        "titulo": "SVET, reporte SICOIN enero a noviembre de 2026",
+        "url": "https://svet.gob.gt/tu-gobierno-en-numeros/",
+        "detalle": "Fundamento documental; no acredita una secuencia informática obligatoria."
+      }
+    ]
   },
   {
     "id": "credito-presupuestario",
@@ -147,31 +165,95 @@
     "id": "saldo-disponible",
     "termino": "Saldo disponible",
     "categoria": "Conceptos presupuestarios",
-    "definicion": "Monto restante conforme a la etapa y restricciones del registro.",
-    "ejemplo": "En un hospital público: consultar o documentar «saldo disponible» durante la gestión de recursos, de acuerdo con los procedimientos aplicables.",
-    "fuente": "Ejecución",
-    "url": "https://www.minfin.gob.gt/wp-content/uploads/archivos/manuales/aspectos_basicos_del_presupuesto.pdf",
-    "revision": "Síntesis didáctica; verificar aplicación específica en normativa vigente."
+    "definicion": "Crédito aún utilizable para una finalidad presupuestaria, sujeto a las afectaciones y restricciones aplicables.",
+    "ejemplo": "Caso ficticio: vigente Q80,000, comprometido Q50,000 y reserva adicional no incluida Q8,000: saldo operativo estimado Q22,000, sujeto a validación.",
+    "fuente": "Ley Orgánica del Presupuesto, artículo 26",
+    "url": "https://gae.gob.gt/wp-content/uploads/2026/04/Ley-Organica-del-Presupuesto.pdf#page=12",
+    "revision": "2026-12-12 · Revisión documental oficial; verificar reglas específicas y reformas aplicables.",
+    "explicacion": "El saldo por comprometer de un reporte no necesariamente equivale al disponible operativo: deben examinarse reservas y precompromisos sin descontarlos dos veces.",
+    "finalidad": "Determinar si una solicitud hospitalaria puede continuar a revisión de compra.",
+    "procedimiento": "Consultar reporte de la estructura y ejercicio correctos; identificar vigente, compromiso y afectaciones pendientes; conciliar con expedientes y confirmar disponibilidad antes de autorizar el trámite.",
+    "caso": "Caso ficticio: vigente Q80,000, comprometido Q50,000 y reserva adicional no incluida Q8,000: saldo operativo estimado Q22,000, sujeto a validación.",
+    "advertencia": "No confundir saldo por devengar, saldo por pagar ni efectivo con crédito utilizable; evitar duplicar descuentos.",
+    "diferencias": "No confundir saldo por devengar, saldo por pagar ni efectivo con crédito utilizable; evitar duplicar descuentos.",
+    "documentos": "Reporte SICOIN y control de solicitudes pendientes.",
+    "cuando": "En la fase de gestión indicada en el procedimiento, conforme a las responsabilidades institucionales.",
+    "estado": "desarrollada",
+    "nivel": "tecnica",
+    "confianza": "Media: fuente oficial contrastada; ejemplo y procedimiento didácticos, sin certificación integral de vigencia.",
+    "fuentes_detalladas": [
+      {
+        "titulo": "Ley Orgánica del Presupuesto, artículo 26",
+        "url": "https://gae.gob.gt/wp-content/uploads/2026/04/Ley-Organica-del-Presupuesto.pdf#page=12",
+        "detalle": "Fundamento documental; no acredita una secuencia informática obligatoria."
+      },
+      {
+        "titulo": "SVET, reporte SICOIN enero a noviembre de 2026",
+        "url": "https://svet.gob.gt/tu-gobierno-en-numeros/",
+        "detalle": "Referencia de columnas de ejecución y saldos."
+      }
+    ]
   },
   {
     "id": "insuficiencia-presupuestaria",
     "termino": "Insuficiencia presupuestaria",
     "categoria": "Conceptos presupuestarios",
-    "definicion": "Situación en que el saldo no cubre el gasto previsto.",
-    "ejemplo": "En un hospital público: consultar o documentar «insuficiencia presupuestaria» durante la gestión de recursos, de acuerdo con los procedimientos aplicables.",
-    "fuente": "Ejecución",
-    "url": "https://www.minfin.gob.gt/wp-content/uploads/archivos/manuales/aspectos_basicos_del_presupuesto.pdf",
-    "revision": "Síntesis didáctica; verificar aplicación específica en normativa vigente."
+    "definicion": "Diferencia entre el crédito utilizable y el monto requerido cuando este último es mayor.",
+    "ejemplo": "Caso ficticio: solicitud de Q35,000 con saldo utilizable Q20,000; faltan Q15,000. No se presume aprobada una transferencia por ese importe.",
+    "fuente": "Ley Orgánica del Presupuesto, artículo 26",
+    "url": "https://gae.gob.gt/wp-content/uploads/2026/04/Ley-Organica-del-Presupuesto.pdf#page=12",
+    "revision": "2026-12-12 · Revisión documental oficial; verificar reglas específicas y reformas aplicables.",
+    "explicacion": "Puede existir presupuesto global suficiente pero faltar crédito en la estructura que corresponde al gasto. La falta de caja es un problema distinto.",
+    "finalidad": "Prevenir compromisos sin respaldo en solicitudes de insumos hospitalarios.",
+    "procedimiento": "Identificar imputación y monto total; contrastar con saldo validado; informar la brecha y devolver o mantener pendiente la solicitud según el flujo institucional; evaluar modificación autorizada o reprogramación; verificar nuevamente antes de continuar.",
+    "caso": "Caso ficticio: solicitud de Q35,000 con saldo utilizable Q20,000; faltan Q15,000. No se presume aprobada una transferencia por ese importe.",
+    "advertencia": "No fraccionar solicitudes para aparentar suficiencia ni comprometer contra modificaciones todavía no aprobadas.",
+    "diferencias": "No fraccionar solicitudes para aparentar suficiencia ni comprometer contra modificaciones todavía no aprobadas.",
+    "documentos": "Solicitud, reporte de saldo y expediente de modificación cuando proceda.",
+    "cuando": "En la fase de gestión indicada en el procedimiento, conforme a las responsabilidades institucionales.",
+    "estado": "desarrollada",
+    "nivel": "tecnica",
+    "confianza": "Media: fuente oficial contrastada; ejemplo y procedimiento didácticos, sin certificación integral de vigencia.",
+    "fuentes_detalladas": [
+      {
+        "titulo": "Ley Orgánica del Presupuesto, artículo 26",
+        "url": "https://gae.gob.gt/wp-content/uploads/2026/04/Ley-Organica-del-Presupuesto.pdf#page=12",
+        "detalle": "Fundamento documental; no acredita una secuencia informática obligatoria."
+      },
+      {
+        "titulo": "SVET, reporte SICOIN enero a noviembre de 2026",
+        "url": "https://svet.gob.gt/tu-gobierno-en-numeros/",
+        "detalle": "Referencia de columnas de ejecución y saldos."
+      }
+    ]
   },
   {
     "id": "techo-presupuestario",
     "termino": "Techo presupuestario",
     "categoria": "Conceptos presupuestarios",
-    "definicion": "Límite de recursos comunicado para formular asignaciones.",
-    "ejemplo": "En un hospital público: consultar o documentar «techo presupuestario» durante la gestión de recursos, de acuerdo con los procedimientos aplicables.",
-    "fuente": "Ejecución",
-    "url": "https://www.minfin.gob.gt/wp-content/uploads/archivos/manuales/aspectos_basicos_del_presupuesto.pdf",
-    "revision": "Síntesis didáctica; verificar aplicación específica en normativa vigente."
+    "definicion": "Límite de referencia comunicado para preparar una propuesta de presupuesto.",
+    "ejemplo": "Caso ficticio: techo comunicado Q12 millones y necesidades estimadas Q14 millones; documentar brecha Q2 millones y priorizar dentro del límite, sin asumir ampliación.",
+    "fuente": "MINFIN, comunicado del 2 de julio de 2026",
+    "url": "https://prensa.gob.gt/comunicado/minfin-presenta-techos-presupuestarios-para-2027-y-detalla-avance-del-gasto-publico",
+    "revision": "2026-12-12 · Revisión documental oficial; verificar reglas específicas y reformas aplicables.",
+    "explicacion": "El techo preliminar orienta la formulación y puede cambiar antes de la aprobación. No constituye por sí solo autorización para gastar.",
+    "finalidad": "Ordenar necesidades de servicios hospitalarios durante la formulación anual.",
+    "procedimiento": "Identificar ejercicio y alcance del techo comunicado; estimar necesidades y costos; priorizar obligaciones y metas; ajustar propuesta y documentar brechas; conciliar con la asignación finalmente aprobada.",
+    "caso": "Caso ficticio: techo comunicado Q12 millones y necesidades estimadas Q14 millones; documentar brecha Q2 millones y priorizar dentro del límite, sin asumir ampliación.",
+    "advertencia": "No tratar un techo preliminar como presupuesto vigente ni mezclar cifras institucionales con las de una unidad ejecutora.",
+    "diferencias": "No tratar un techo preliminar como presupuesto vigente ni mezclar cifras institucionales con las de una unidad ejecutora.",
+    "documentos": "Comunicación de techos, anteproyecto y matriz de necesidades.",
+    "cuando": "En la fase de gestión indicada en el procedimiento, conforme a las responsabilidades institucionales.",
+    "estado": "desarrollada",
+    "nivel": "tecnica",
+    "confianza": "Media: fuente oficial contrastada; ejemplo y procedimiento didácticos, sin certificación integral de vigencia.",
+    "fuentes_detalladas": [
+      {
+        "titulo": "MINFIN, comunicado del 2 de julio de 2026",
+        "url": "https://prensa.gob.gt/comunicado/minfin-presenta-techos-presupuestarios-para-2027-y-detalla-avance-del-gasto-publico",
+        "detalle": "Fundamento documental; no acredita una secuencia informática obligatoria."
+      }
+    ]
   },
   {
     "id": "anteproyecto-de-presupuesto",
